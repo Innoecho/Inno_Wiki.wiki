@@ -21,3 +21,11 @@
 
 恢复`/bin/idea.properties`，再次运行`/bin/studio.sh`，正常安装即可。
 
+# 虚拟机安装
+
+Android Studio自带的模拟器虽然在不断完善，然而我采用号称最快的Android模拟器——Genymotion
+- 首先安装[Virtualbox](https://www.virtualbox.org/)，这个需要注意版本要在5.0.4以上
+- 安装[Genymotion](https://www.genymotion.com/)，除了安装以外，还需要注册账号，并申请License
+- 安装Androd Studio插件，如果网络不给力的话，可以在[这里](https://www.genymotion.com/plugins/)下载手动安装
+- 这样就可以在Android Studio中启动Genymotion，第一次运行需要指定安装目录
+- 下载想要的Android机，Enjoy~
