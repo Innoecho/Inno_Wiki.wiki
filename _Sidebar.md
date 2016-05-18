@@ -1,5 +1,6 @@
 - **基本**
   - [[固件编译]]
   - [[Github]]
+  - [[Android Studio for Ubuntu]]
 - **外设**
   - [[蓝牙模块]]
