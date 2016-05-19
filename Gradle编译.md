@@ -17,6 +17,8 @@
 - **SDK Location not found**：执行`export ANDROID_HOME=<sdk dir>`配置环境变量
 - **failed to find Build Tools revision**：修改build.gradle文件
 
+我编译的是DroneKit的例子Hello Drone，这个例子教程中导入的库是**'com.o3dr.android:dronekit-android:2.3.+'**，github上的版本导入的库是**'com.o3dr.android:dronekit-android:2.7.+'**，然而这两种都会提示无法找到对应的库，在[jcenter](https://jcenter.bintray.com/com/o3dr/)中最新的库是**'com.o3dr.android:dronekit-android:2.9.0'**，导入这个库就不会报错了。
+
 # 编译APK
 
 执行
