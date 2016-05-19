@@ -1,6 +1,8 @@
 - **基本**
   - [[固件编译]]
   - [[Github]]
-  - [[Android Studio安装]]
 - **外设**
   - [[蓝牙模块]]
+- **Android**
+  - [[Android Studio安装]]
+  - [[Gradle编译]]
