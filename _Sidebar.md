@@ -6,3 +6,7 @@
 - **Android**
   - [[Android Studio安装]]
   - [[Gradle编译]]
+- **Ubuntu**
+  - [[科学上网]]
+  - [[Apt get Update更新问题]]
+
