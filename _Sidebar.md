@@ -9,4 +9,7 @@
 - **Ubuntu**
   - [[科学上网]]
   - [[Apt get Update更新问题]]
+- **Webpy**
+  - [[Basic Blog]]
+  - [[微信公众号服务]]
 
