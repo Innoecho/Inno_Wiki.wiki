@@ -9,7 +9,9 @@
 - **Ubuntu**
   - [[科学上网]]
   - [[Apt get Update更新问题]]
-- **Webpy**
-  - [[Basic Blog]]
-  - [[微信公众号服务接口]]
+- **Python**
+  - [[Sublime配置Python解释器]]
+  - **Webpy**
+    - [[Basic Blog]]
+    - [[微信公众号服务接口]]
 
